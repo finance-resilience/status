@@ -12,8 +12,8 @@ sites:
 status-website:
   # No custom domain: served from GitHub Pages at finance-resilience.github.io/status
   baseUrl: /status
-  name: Finres Status
-  introTitle: "**Finres** service status"
+  name: finres Status
+  introTitle: "**finres** service status"
   introMessage: Live availability of finres.org and Orbit services.
   navbar:
     - title: Status
