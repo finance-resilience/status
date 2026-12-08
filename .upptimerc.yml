@@ -10,8 +10,7 @@ sites:
     url: https://conseiller.orbit.finres.org
 
 status-website:
-  # No custom domain: served from GitHub Pages at finance-resilience.github.io/status
-  baseUrl: /status
+  cname: status.finres.org
   name: finres Status
   introTitle: "**finres** service status"
   introMessage: Live availability of finres.org and Orbit services.
