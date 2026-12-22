@@ -22,35 +22,39 @@
     "url": "https://orbit.finres.org",
     "icon": "https://icons.duckduckgo.com/ip3/orbit.finres.org.ico",
     "slug": "orbit",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 846,
-    "timeDay": 728,
-    "timeWeek": 714,
-    "timeMonth": 846,
-    "timeYear": 846,
-    "dailyMinutesDown": {}
+    "time": 825,
+    "timeDay": 587,
+    "timeWeek": 680,
+    "timeMonth": 825,
+    "timeYear": 825,
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   },
   {
     "name": "Orbit Conseiller",
     "url": "https://conseiller.orbit.finres.org",
     "icon": "https://icons.duckduckgo.com/ip3/conseiller.orbit.finres.org.ico",
     "slug": "orbit-conseiller",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 859,
-    "timeDay": 619,
-    "timeWeek": 763,
-    "timeMonth": 859,
-    "timeYear": 859,
-    "dailyMinutesDown": {}
+    "time": 832,
+    "timeDay": 479,
+    "timeWeek": 710,
+    "timeMonth": 832,
+    "timeYear": 832,
+    "dailyMinutesDown": {
+      "2026-12-22": 0
+    }
   }
 ]
